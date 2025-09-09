@@ -189,3 +189,6 @@ dmypy.json
 .vscode
 
 tags
+
+# cuDNN
+docker/*.tar.xz
